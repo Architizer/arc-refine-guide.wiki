@@ -8,6 +8,7 @@ When creating a new project, make sure the proper encoding is set.
 
 Click Edit Cells > Transform to paste a recipe.
 
+
 ###### General Recipe
 
 ```
