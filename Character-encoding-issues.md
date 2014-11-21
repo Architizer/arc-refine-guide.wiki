@@ -1,12 +1,15 @@
 #### Overview
 
 When creating a new project, make sure the proper encoding is set. 
-* Data we work with typically uses UTF-8 encoding. 
-* However, the Awards website uses ISO-8859-1. 
-* Design tools & creative suites might use UTF-17 & BOM. 
+* Data we work with typically uses UTF-8 encoding
+* However, the Awards website uses ISO-8859-1
+* Design tools & creative suites might use UTF-17 & BOM
 * Sometimes corruptions in data cannot be recovered, in which case you can try the following recipes
 
-Click Edit Cells > Transform to paste a recipe.
+1) Find abnormal characters: Facet > Customized Facet > Unicode char-code <br>
+2) Highlight towards the graph's end <br>
+3) Click Edit Cells > Transform and paste in a recipe <br>
+
 
 
 ###### General Recipe
