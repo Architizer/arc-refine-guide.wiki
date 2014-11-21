@@ -1,4 +1,6 @@
-### Corrupted email check (mistyped domains, spaces, etc.)
+### Email address check
+
+Checks for mistyped domains, spaces, atypical characters
 
 Filter by regex
 ```
@@ -7,7 +9,7 @@ Filter by regex
 Star rows, then facet by unstarred to see false emails. 
 
 
-### Eliminating common domains
+### Search common domains
 
 Filter by regex
 ```
