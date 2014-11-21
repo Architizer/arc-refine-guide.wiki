@@ -6,6 +6,8 @@ When creating a new project, make sure the proper encoding is set.
 * Design tools & creative suites might use UTF-17 & BOM. 
 * Sometimes corruptions in data cannot be recovered, in which case you can try the following recipes
 
+Click Edit Cells > Transform to paste a recipe.
+
 ###### General Recipe
 
 ```
