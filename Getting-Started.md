@@ -2,8 +2,6 @@
 
 * Always keep unique identifier for each record
 
-***
-
 ##### Creating a Project
 
 In general,
