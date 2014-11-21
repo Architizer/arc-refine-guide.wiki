@@ -1,6 +1,6 @@
 ##### Before Importing
 
-* Always keep unique identifier for each record
+* Always keep unique identifier for each record (e.g. Salesforce ID or email)
 
 ##### Creating a Project
 
