@@ -1,4 +1,4 @@
-# Filtering with RegExr
+## Filtering with RegExr
 
 ### Names ending with a comma or period
 
@@ -6,7 +6,7 @@
 \.$|\,$
 ````
 
-# Transforming with GREL
+## Transforming with GREL
 
 ### Names ending with a comma or period
 
