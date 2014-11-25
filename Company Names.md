@@ -1,6 +1,6 @@
 ## Filtering with RegExr
 
-### Names ending with a comma or period
+#### Names ending with a comma or period
 
 ````
 \.$|\,$
@@ -8,7 +8,7 @@
 
 ## Transforming with GREL
 
-### Names ending with a comma or period
+#### Names ending with a comma or period
 
 ````
 value.replace(/(\.,$|\.$|\,$)/, '')
@@ -17,7 +17,7 @@ value.replace(/(\.,$|\.$|\,$)/, '')
 ### ARC
 
 ````
-value.replace(' Architectural And Interior Design', '').replace(' Architecture + Interiors', '').replace(' Architecture and Interiors', '').replace(' Architecture & Interiors', '').replace(' Architecture / Planning', '').replace(' Architects & Planners', '').replace(' Architecture & Planning', '').replace(' & Architecture', '').replace(' Assoc., Architects', 'Associates').replace(' AIA - Architect', '').replace(' Architecture + Design', '').replace('Architecture & Design', '').replace(' architecture & design', '').replace(', Architectural Design', '').replace(', architectural design', '').replace(', Architects & Builders', '').replace(', architect.', '').replace(', architect', '').replace(', Architect', '').replace('Architecture.', 'Architecture')
+value.replace(' Architectural And Interior Design', '').replace(' Architecture + Interiors', '').replace(' Architecture and Interiors', '').replace(' Architecture & Interiors', '').replace(' Architecture / Planning', '').replace(' Architects & Planners', '').replace(' Architecture & Planning', '').replace(' & Architecture', '').replace(' Assoc., Architects', ' Associates').replace(' AIA - Architect', '').replace(' Architecture + Design', '').replace('Architecture & Design', '').replace(' architecture & design', '').replace(', Architectural Design', '').replace(', architectural design', '').replace(', Architects & Builders', '').replace(' Architects & Engineering', '').replace(' Architects+Engineers' , '').replace(' Residential Architecture', ' Architecture').replace(' Architects & Interior Designers', '').replace(' architecture and interiors', '').replace(' Architects / Interior Designers', '').replace(' Architecture/Interior Design', '').replace(' - Architects Interiors', '').replace(' Architects & Land Planners', '').replace(' Architecture And Design', '').replace(' Architects Planners', ' Architects').replace(' Architect and Landscape Architect','').replace(', architect.', '').replace(', architect', '').replace(', Architect', '').replace(' Architects & Assoc', ' Architects').replace(' Architecture Design', ' Architecture').replace(' Architects and Associates', ' Architects').replace(' Architect & Associates', ' Architect').replace(' architecture and planning', ' Architecture').replace(' Architecture + Sustainability', ' Architecture').replace(' Architects & Engineering','').replace(' Architects & Engineers','').replace(' & Associated Architects',' Associates').replace(' Planning Interiors',' Interiors').replace(' Architects & Design Consultants', '').replace(' Architectural Services Limited', ' Architecture').replace(' Architectural Design', ' Architects').replace(' Architecture+Design', ' Architecture').replace(' Architecture and Interior Design',' Architecture').replace(' Engineering and Design','Design').replace(' Architecture Interior Design',' Architecture').replace(' Architectural Design',' Architecture').replace(' Architect & Assoc P.A',' Architect').replace(' Architect & Planner','').replace(' Architectural Group', '').replace(' Architect/Planner',' Architect').replace(' Architect and Associates',' Architects').replace(', A.I.A','').replace(' Architecture and Design','Architecture').replace(', CEcD - Architect','Architect')
 ````
 
 ### INC
