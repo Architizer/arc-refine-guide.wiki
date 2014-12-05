@@ -11,13 +11,15 @@ Star rows, then facet by unstarred to see false emails.
 
 ### Search common email domains
 
+In cases where you need to suppress company domain names, make sure to exclude these from the suppression
+
 Filter by regex
 ```
-gmail|yahoo|hotmail|aol|aim|nifty|outlook|orange|facebook|linkedin|ymail|wanadoo.fr|online.fr|mac.com|mail.telepac.pt|mail.bg|msn.com|vip.163|verizon.net|atmail|bitmessage.ch|fastmail|gmx.com|hushmail|icloud|lycos|mail.com|mail.ru|rediffmail|runbox|
+gmail|yahoo|hotmail|aol|nifty|outlook|orange|facebook|linkedin|ymail|wanadoo.fr|online.fr|mac.com|mail.telepac.pt|mail.bg|msn|vip.163|verizon.net|atmail|bitmessage.ch|fastmail|gmx|hushmail|icloud|lycos|mail.com|mail.ru|rediffmail|runbox|yandex|inbox.com|fanbox
 ```
 filter separately
 ```
-me.com
+me.com|aim
 ```
 
 ### Search common website domains
