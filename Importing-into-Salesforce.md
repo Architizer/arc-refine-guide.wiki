@@ -1,4 +1,12 @@
-### Common website domains
+
+## Use Cases for RingLead
+
+#### >Importing new leads or contacts
+
+#### >Data Cleanse
+
+
+##### Note: Common website domains
 
 - If you're importing into Salesforce using RingLead, note that it may group contacts or leads under the same account by website domain. Avoid merging contacts from different firms by considering shared website domains:
 
@@ -11,14 +19,13 @@ LinkedIn|linkedin|Behance|behance|BDA-Architekten|bda-architekten|NE.jp|ne.jp|Fa
 
 ## Use Cases for Import Wizard 
 
--Go to Data Management | Import Leads | Start the Import Wizard
--Under Matching Type, choose Salesforce.com ID. Click Next
--Select Overwrite existing lead values
--Map the Lead ID field (or Contact ID) to the Lead ID column in your local file, as well as all other fields
--Review, and click Import Now
--More info [here](https://help.salesforce.com/HTViewHelpDoc?id=faq_import_general_update_with_import_wizard.htm&language=en_US)
-
-
+###Updating records
+- Go to Data Management | Import Leads | Start the Import Wizard
+- Under Matching Type, choose Salesforce.com ID
+- Select Overwrite existing lead values
+- Map the Lead ID / Contact ID field to the Lead ID / Contact ID column in your local file
+- Map other fields, review, and import
+- More info [here](https://help.salesforce.com/HTViewHelpDoc?id=faq_import_general_update_with_import_wizard.htm&language=en_US)
 
 
 ##Use Cases for [dataloader.io](www.dataloader.io)
