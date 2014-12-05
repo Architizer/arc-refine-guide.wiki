@@ -1,21 +1,28 @@
 
 ## Use Cases for RingLead
 
-#### >Importing new leads or contacts
+### Importing new leads or contacts
+- When upserting records, you can adjust how Ringlead matches on the Account Name and other fields under Account Name.
+```
+    Loose - match by similar company name, phone, website and more
+    Medium - match by similar company name field only
+    Strong - match by exact company name field Address fields are always considered when looking at duplicate  Accounts. To require portions of the address, you may select that option from the appropriate dropdown. 
+    Considered - Considered to match existing Accounts Required - Required to match existing Accounts
+```
 
-#### >Data Cleanse
-
-
-##### Note: Common website domains
-
+##### Note on common website domains
 - If you're importing into Salesforce using RingLead, note that it may group contacts or leads under the same account by website domain. Avoid merging contacts from different firms by considering shared website domains:
 
-Filter by regex
+In google refine, filter by regex
 ```
-LinkedIn|linkedin|Behance|behance|BDA-Architekten|bda-architekten|NE.jp|ne.jp|Facebook|facebook|Architectes.org|architectes.org|bm-architectes|BM-Architectes|europaconcorsi.com|ec2.it|archilovers.com|world-architects|
+LinkedIn|linkedin|Behance|behance|BDA-Architekten|bda-architekten|NE.jp|ne.jp|Facebook|facebook|Architectes.org|architectes.org|bm-architectes|BM-   Architectes|europaconcorsi.com|ec2.it|archilovers.com|world-architects
 ```
-
 - Create a second column called "Website 2", and transfer these values over. Delete these addresses from original "Website" column. 
+
+### Data cleaning
+- Merging leads, contacts, or accounts
+
+
 
 ## Use Cases for Import Wizard 
 
