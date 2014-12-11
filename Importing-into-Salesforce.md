@@ -14,9 +14,9 @@
 - If you're importing into Salesforce using RingLead, note that it may group contacts or leads under the same account by website domain. Avoid merging contacts from different firms by considering shared website domains:
 
 In google refine, filter by regex
-```
-LinkedIn|linkedin|Behance|behance|BDA-Architekten|bda-architekten|NE.jp|ne.jp|Facebook|facebook|Architectes.org|architectes.org|bm-architectes|BM-   Architectes|europaconcorsi.com|ec2.it|archilovers.com|world-architects|archinet|architectsusa.com|
-```
+
+`LinkedIn|linkedin|Behance|behance|BDA-Architekten|bda-architekten|NE.jp|ne.jp|Facebook|facebook|Architectes.org|architectes.org|bm-architectes|BM-   Architectes|europaconcorsi.com|ec2.it|archilovers.com|world-architects|archinet|architectsusa.com|members.architecture.com|picasaweb.google.com|web.mac.com|enablis.co.uk`
+
 - Create a second column called "Website 2", and transfer these values over. Delete these addresses from original "Website" column. 
 
 ### Data cleaning
