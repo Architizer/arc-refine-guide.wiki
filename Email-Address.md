@@ -15,10 +15,11 @@ In cases where you need to suppress company domain names, make sure to exclude t
 
 Filter by regex
 ```
-gmail|yahoo|hotmail|aol|nifty|outlook|orange|facebook|linkedin|ymail|wanadoo.fr|online.fr|mac.com|mail.telepac.pt|mail.bg|msn|vip.163|verizon.net|atmail|bitmessage.ch|fastmail|gmx|hushmail|icloud|lycos|mail.com|mail.ru|rediffmail|runbox|yandex|inbox.com|fanbox
+gmail|yahoo|hotmail|aol|nifty|outlook|orange|facebook|linkedin|ymail|wanadoo.fr|online.fr|mac.com|mail.telepac.pt|mail.bg|msn|vip.163|verizon.net|atmail|fastmail|gmx|hushmail|icloud|lycos|mail.com|mail.ru|rediffmail|runbox|yandex|inbox.com|fanbox|live.com|comcast.net|bell.net|bigpond.com|bigpond.net.au|btconnect
 ```
 filter separately
 ```
 me.com|aim
 ```
 
+  
