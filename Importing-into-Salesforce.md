@@ -15,7 +15,7 @@
 
 In google refine, filter by regex
 
-`LinkedIn|linkedin|Behance|behance|BDA-Architekten|bda-architekten|NE.jp|ne.jp|Facebook|facebook|Architectes.org|architectes.org|bm-architectes|BM-   Architectes|europaconcorsi.com|ec2.it|archilovers.com|world-architects|archinet|architectsusa.com|members.architecture.com|picasaweb.google.com|web.mac.com|enablis.co.uk`
+`LinkedIn|linkedin|Behance|behance|BDA-Architekten|bda-architekten|NE.jp|ne.jp|Facebook|facebook|Architectes.org|architectes.org|bm-architectes|BM-   Architectes|europaconcorsi.com|ec2.it|archilovers.com|world-architects|archinet|architectsusa.com|members.architecture.com|picasaweb.google.com|web.mac.com|enablis.co.uk|host.trustab.org|sites.google.com|www.firmy.cz`
 
 - Create a second column called "Website 2", and transfer these values over. Delete these addresses from original "Website" column. 
 
