@@ -2,6 +2,7 @@
 ## Use Cases for RingLead
 
 ### Importing new leads or contacts
+- Import a tab \t separated file with UTF-16 encoding. You can export a \t file in google refine using the Custom Tabular Exporter. 
 - When upserting records, you can adjust how Ringlead matches on the Account Name and other fields under Account Name.
 ```
     Loose - match by similar company name, phone, website and more
