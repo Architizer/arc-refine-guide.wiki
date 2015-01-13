@@ -32,10 +32,9 @@ In google refine, filter by regex
 - Under Matching Type, choose Salesforce.com ID
 - Select Overwrite existing lead values
 - Map the Lead ID / Contact ID field to the Lead ID / Contact ID column in your local file
-- Map other fields, review, and import
+- Map other fields, review, and import (Note: MUST have Last Name to update / import records)
 - More info [here](https://help.salesforce.com/HTViewHelpDoc?id=faq_import_general_update_with_import_wizard.htm&language=en_US)
 
--Note: MUST have Last Name to update / import records
 
 ##Use Cases for [dataloader.io](www.dataloader.io)
 
