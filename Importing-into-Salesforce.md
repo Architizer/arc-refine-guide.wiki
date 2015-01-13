@@ -35,6 +35,7 @@ In google refine, filter by regex
 - Map other fields, review, and import
 - More info [here](https://help.salesforce.com/HTViewHelpDoc?id=faq_import_general_update_with_import_wizard.htm&language=en_US)
 
+-Note: MUST have Last Name to update / import records
 
 ##Use Cases for [dataloader.io](www.dataloader.io)
 
