@@ -14,12 +14,10 @@ When creating a new project, make sure the proper encoding is set.
 
 ###### General Recipe
 
-
 value.replace(' ¿', '¿') .replace('Ã„', 'Ä').replace('Ã…', 'Å').replace('Ã¤', 'ä').replace(' ª', 'ª').replace('Ã€', 'À').replace('Ã', 'Á').replace('Ãƒ', 'Ã').replace('Ã', 'à').replace('Ã¡', 'á').replace('Ã£', 'ã').replace('Ã¥', 'å').replace('Ã†', 'Æ').replace('Ã¦', 'æ').replace('Ã‡', 'Ç').replace('Ã§', 'ç').replace('Ãˆ', 'È').replace('Ã‰', 'É').replace('Ã‹', 'Ë').replace('Ã¨', 'è').replace('Ã©', 'é').replace('Ãª', 'ê').replace('Ã«', 'ë').replace('ÃŒ', 'Ì').replace('Ã', 'Í').replace('ÃŽ', 'Î').replace('Ã', 'Ï').replace('Ã¬', 'ì').replace('Ã­', 'í').replace('Ã¯', 'ï').replace('Ã®', 'î').replace('Ã‘', 'Ñ').replace('Ã±', 'ñ').replace('Ã´', 'ô').replace(' º', 'º').replace('Ã’', 'Ò').replace('Ã“', 'Ó').replace('Ã”', 'Ô').replace('Ã•', 'Õ').replace('Ã˜', 'Ø').replace('Ã–', 'Ö').replace('Ã²', 'ò').replace('Ã³', 'ó').replace('Ãµ', 'õ').replace('Ã¶', 'ö').replace('Ã¸', 'ø').replace('ÃŸ', 'ß').replace('Ã›', 'Û').replace('Ã™', 'Ù').replace('Ãš', 'Ú').replace('Ãœ', 'Ü').replace('Ã¹', 'ù').replace('Ãº', 'ú').replace('Ã»', 'û').replace('Ã¼', 'ü').replace('Ã¿', 'ÿ').replace('à‡', 'ç').replace('à˜', 'ø').replace('Å¢', 'Ţ').replace('Åž', 'Ş').replace('à“', 'ó').replace('à“', 'ó' ).replace('Ä˜', 'ę').replace('àŸ', 'ß').replace('à•', 'õ')
 
 
-value.replace('√É∆í√Ç¬∂','ö').replace('√É∆í√Ç¬©','é').replace('√É∆í√Ç‚Äì','Ö').replace('√É∆í√Ç¬°', 'á').replace('√É∆í√Ç¬≠','í').replace('√É∆í√Ç¬£','ã').replace('√É∆í√Ç¬Å','Á').replace('l√É∆í√Ç¬≤','ò').replace('√É∆í√Ç¬ß','ç').replace('√É∆í√Ç≈∏','ß').replace('√É∆í√Ç‚Ä¶','Å').replace('√É∆í√Ç¬§','ä').replace('√É∆í√Ç¬∏','ø').replace('√É∆í√Ç¬•','å').replace('√É∆í√Ç¬≥','ó').replace('√É∆í√Ç¬®','è').replace('√É‚Äö√Ç¬Æ','®').replace('√É‚Ä¶√Ç¬°a','š').replace('√É∆í√Ç¬©','é').replace('√É∆í√Ç¬±','ñ')
-
+value.replace('√É∆í√Ç¬∂','ö').replace('√É∆í√Ç¬©','é').replace('√É∆í√Ç‚Äì','Ö').replace('√É∆í√Ç¬°', 'á').replace('√É∆í√Ç¬≠','í').replace('√É∆í√Ç¬£','ã').replace('√É∆í√Ç¬Å','Á').replace('l√É∆í√Ç¬≤','ò').replace('√É∆í√Ç¬ß','ç').replace('√É∆í√Ç≈∏','ß').replace('√É∆í√Ç‚Ä¶','Å').replace('√É∆í√Ç¬§','ä').replace('√É∆í√Ç¬∏','ø').replace('√É∆í√Ç¬•','å').replace('√É∆í√Ç¬≥','ó').replace('√É∆í√Ç¬®','è').replace('√É‚Äö√Ç¬Æ','®').replace('√É‚Ä¶√Ç¬°a','š').replace('√É∆í√Ç¬©','é').replace('√É∆í√Ç¬±','ñ').replace('√É∆í√Ç¬¥','ô').replace('√É‚Äö√Ç¬¥','').replace('√É∆í√Ç','à').replace('à≈°','Ú').replace('à¬º','ü').replace('ƒü','ğ').replace('√á','Ç').replace('√É‚Äö√Ç¬™','ª')
 
 ###### Accents to non-accents
 ```
