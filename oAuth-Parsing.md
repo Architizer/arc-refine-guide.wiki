@@ -1,4 +1,4 @@
-**Create new column from Oauth data string:**
+**Create new column from OAuth data string:**
 
     {
     "op": "core/column-addition",
