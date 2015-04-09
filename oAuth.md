@@ -1,4 +1,8 @@
-**Create new column from OAuth data string:**
+### Reference Links:
+Google Language Codes: https://developers.google.com/adwords/api/docs/appendix/languagecodes
+LinkedIn Country Codes: http://booleanstrings.com/2012/11/15/100-country-codes-on-linkedin/
+
+### **Create new column from OAuth data string:**
 
     {
     "op": "core/column-addition",
