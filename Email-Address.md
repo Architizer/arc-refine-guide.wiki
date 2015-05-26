@@ -24,6 +24,6 @@ me.com|aim|sky.com|mail.com|email.com
 
 International extensions
 ```
-.com.au|.co.il|.com|.de|.co.uk|.com.au|.se|.it|.fr|.cl|.ar|.kr|.pl|.co|.br|.es|.at|.dk|.no|
+.com.au|.co.il|.co.jp|\.com|\.nl|\.de|\.ch|.co.uk|.com.au|\.se|\.it|\.fr|\.cl|\.ar|\.kr|\.pl|\.co|\.br|\.es|\.at|\.dk|\.no|\.hk|\.cz|\.net|\.pt|\.fi|\.pro|\.eu|\.jp|\.org|\.info|\.net|\.be|
 ```
   
