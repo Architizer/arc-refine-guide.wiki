@@ -22,4 +22,8 @@ filter separately
 me.com|aim|sky.com|mail.com|email.com
 ```
 
+International extensions
+```
+.com.au|.co.il|.com|.de|.co.uk|.com.au|.se|.it|.fr|.cl|.ar|.kr|.pl|.co|.br|.es|.at|.dk|.no|
+```
   
