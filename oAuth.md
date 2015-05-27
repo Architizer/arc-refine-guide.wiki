@@ -1,7 +1,7 @@
 ### **Create new column from OAuth data string:**
 ### Reference Links:
 
-    {
+    [{
     "op": "core/column-addition",
     "description": "Create column Facebook_ID at index 11 based on column Provider Info using expression value.parseJson().auth.raw.id",
     "engineConfig": {
@@ -5532,7 +5532,7 @@
     "baseColumnName": "Provider Info",
     "expression": "value.parseJson().auth.info.urls.linkedin",
     "onError": "set-to-blank"
-  }
+  }]
 
 
 
