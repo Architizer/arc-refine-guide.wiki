@@ -34,19 +34,19 @@
 
 ## Firm and Firm Team Member Count
 
-   select
+    select
     count(distinct firm_id) as Firms,
     count(distinct object_id) as Users
     from firms_firmattribution where content_type_id = 14
 
 ## Firm Team Members Created by Quarter
 
-    select
-   concat (extract(year from created),' Q',FLOOR((extract(month from created)-1)/3)+1),    
-   count(distinct object_id) as Users
+    select    
+    concat (extract(year from created),' Q',FLOOR((extract(month from created)-1)/3)+1),        
+    count(distinct object_id) as Users
     from firms_firmattribution where content_type_id = 14
-    group by
-   concat (extract(year from created),' Q',FLOOR((extract(month from created)-1)/3)+1)
+    group by    
+    concat (extract(year from created),' Q',FLOOR((extract(month from created)-1)/3)+1)
 
 ## Count of Firms and Firm Team Members Associated by Project Typology
 
